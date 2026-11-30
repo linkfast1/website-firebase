@@ -1,0 +1,12 @@
+
+{
+  "hosting": {
+    "site": "bulan65-be246",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
